@@ -1,0 +1,11 @@
+F:\Demo\Gate_Demo\Gate_Demo\bin\Release\Gate_Demo.exe.config
+F:\Demo\Gate_Demo\Gate_Demo\bin\Release\Gate_Demo.exe
+F:\Demo\Gate_Demo\Gate_Demo\bin\Release\Gate_Demo.pdb
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.csproj.AssemblyReference.cache
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.csproj.SuggestedBindingRedirects.cache
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.Properties.Resources.resources
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.csproj.GenerateResource.cache
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.csproj.CoreCompileInputs.cache
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.exe
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.pdb
+F:\Demo\Gate_Demo\Gate_Demo\obj\Release\Gate_Demo.Form1.resources

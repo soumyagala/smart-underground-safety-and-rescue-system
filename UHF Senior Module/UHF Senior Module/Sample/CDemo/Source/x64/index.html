@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RFID Status Monitor (FastAPI WebSocket) on Port 8001</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background-color: #f4f4f4; margin: 0; padding-top: 50px; }
+        h1 { color: #333; }
+        #status-box { 
+            font-size: 3.5em; 
+            padding: 50px; 
+            margin: 50px auto; 
+            max-width: 600px;
+            background-color: #fff;
+            border: 4px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            color: #6c757d;
+            transition: all 0.5s ease-in-out;
+        }
+        .detected {
+            background-color: #dc3545; /* Red for emphasis */
+            color: white !important;
+            border-color: #c82333;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>Chafon RFID Tag Monitor (FastAPI on Port 8001)</h1>
+    <div id="status-box">Connecting to server...</div>
+
+    <script>
+        // Connect to the raw WebSocket endpoint on port 8001
+        const ws = new WebSocket("ws://localhost:8001/ws"); // <--- PORT CHANGED TO 8001
+        const statusBox = document.getElementById('status-box');
+
+        ws.onopen = function() {
+            console.log('WebSocket connected.');
+            statusBox.innerHTML = "Waiting for `./CDemo.out` to detect a tag...";
+            statusBox.classList.remove('detected');
+        };
+
+        // Handler for messages received from the server
+        ws.onmessage = function(event) {
+            const message = event.data;
+            console.log("Received message:", message);
+            
+            if (message === "rfid chafon detected") {
+                // 1. Update the status text and apply the detected style
+                statusBox.innerHTML = message.toUpperCase() + "!";
+                statusBox.classList.add('detected');
+
+                // 2. Reset the style after a short flash
+                setTimeout(function() {
+                    statusBox.classList.remove('detected');
+                    statusBox.innerHTML = "Waiting for next tag read...";
+                }, 1000);
+            }
+        };
+
+        ws.onerror = function(error) {
+            console.error('WebSocket Error:', error);
+            statusBox.innerHTML = "ERROR: WebSocket connection failed on port 8001!";
+            statusBox.style.color = 'red';
+        };
+
+        ws.onclose = function() {
+            console.log('WebSocket closed.');
+            statusBox.innerHTML = "Connection Closed. Please restart the server.";
+            statusBox.style.color = 'orange';
+        };
+    </script>
+</body>
+</html>
