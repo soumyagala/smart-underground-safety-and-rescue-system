@@ -1,0 +1,5 @@
+Worker: Stavan Sheth
+Time: 2026-02-28T10-41-50
+Detected: Helmet, Vest
+Not Detected: Shoes
+-------------------------------------------

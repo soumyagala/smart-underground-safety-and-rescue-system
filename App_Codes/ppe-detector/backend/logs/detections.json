@@ -1,0 +1,500 @@
+[
+    {
+        "worker": "Test User",
+        "detected": [
+            "Goggles",
+            "Vest"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-27T17-40-11"
+    },
+    {
+        "worker": "Test User",
+        "detected": [
+            "Goggles",
+            "Vest"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-27T17-40-38"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-27T17-42-02"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-27T17-44-31"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Goggles",
+            "Gloves",
+            "Mask"
+        ],
+        "notDetected": [
+            "Shoes",
+            "Helmet",
+            "Vest",
+            "Safety Shoes"
+        ],
+        "timestamp": "2026-02-27T22-21-17",
+        "image": "/static-logs/text/2026-02-27T22-21-17_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Goggles",
+            "Gloves",
+            "Mask"
+        ],
+        "notDetected": [
+            "Shoes",
+            "Helmet",
+            "Vest",
+            "Safety Shoes"
+        ],
+        "timestamp": "2026-02-27T22-23-37",
+        "image": "/static-logs/text/2026-02-27T22-23-37_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Gloves",
+            "Goggles",
+            "Mask"
+        ],
+        "notDetected": [
+            "Safety Shoes",
+            "Shoes",
+            "Helmet",
+            "Vest"
+        ],
+        "timestamp": "2026-02-27T22-38-06",
+        "image": "/static-logs/text/2026-02-27T22-38-06_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Vest",
+            "Helmet",
+            "Safety Shoes"
+        ],
+        "timestamp": "2026-02-28T00-26-37",
+        "image": "/static-logs/text/2026-02-28T00-26-37_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T00-47-25",
+        "image": "/static-logs/text/2026-02-28T00-47-25_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Safety Shoes",
+            "Vest",
+            "Helmet"
+        ],
+        "timestamp": "2026-02-28T00-49-54",
+        "image": "/static-logs/text/2026-02-28T00-49-54_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Safety Shoes",
+            "Vest",
+            "Helmet"
+        ],
+        "timestamp": "2026-02-28T00-50-07",
+        "image": "/static-logs/text/2026-02-28T00-50-07_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-13-02",
+        "image": "/static-logs/text/2026-02-28T01-13-02_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-14-06",
+        "image": "/static-logs/text/2026-02-28T01-14-06_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-25-28",
+        "image": "/static-logs/text/2026-02-28T01-25-28_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-30-05",
+        "image": "/static-logs/text/2026-02-28T01-30-05_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-32-54",
+        "image": "/static-logs/text/2026-02-28T01-32-54_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Safety Shoes",
+            "Vest",
+            "Helmet"
+        ],
+        "timestamp": "2026-02-28T01-35-02",
+        "image": "/static-logs/text/2026-02-28T01-35-02_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-39-51",
+        "image": "/static-logs/text/2026-02-28T01-39-51_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-45-42",
+        "image": "/static-logs/text/2026-02-28T01-45-42_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet"
+        ],
+        "notDetected": [
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-49-06",
+        "image": "/static-logs/text/2026-02-28T01-49-06_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-50-47",
+        "image": "/static-logs/text/2026-02-28T01-50-47_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T01-57-18",
+        "image": "/static-logs/text/2026-02-28T01-57-18_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T02-37-59",
+        "image": "/static-logs/text/2026-02-28T02-37-59_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T02-40-22",
+        "image": "/static-logs/text/2026-02-28T02-40-22_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Safety Shoes"
+        ],
+        "timestamp": "2026-02-28T03-23-47",
+        "image": "/static-logs/text/2026-02-28T03-23-47_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Vest",
+            "Helmet",
+            "Safety Shoes"
+        ],
+        "timestamp": "2026-02-28T03-44-45",
+        "image": "/static-logs/text/2026-02-28T03-44-45_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "None"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T03-44-50",
+        "image": "/static-logs/text/2026-02-28T03-44-50_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet"
+        ],
+        "notDetected": [
+            "Vest",
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T04-08-28",
+        "image": "/static-logs/text/2026-02-28T04-08-28_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T05-40-22",
+        "image": "/static-logs/text/2026-02-28T05-40-22_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T09-29-22",
+        "image": "/static-logs/text/2026-02-28T09-29-22_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T09-37-04",
+        "image": "/static-logs/text/2026-02-28T09-37-04_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T09-37-52",
+        "image": "/static-logs/text/2026-02-28T09-37-52_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T10-27-35",
+        "image": "/static-logs/text/2026-02-28T10-27-35_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T10-41-50",
+        "image": "/static-logs/text/2026-02-28T10-41-50_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T14-45-17",
+        "image": "/static-logs/text/2026-02-28T14-45-17_plot.jpg"
+    },
+    {
+        "worker": "Stavan Sheth",
+        "detected": [
+            "Helmet",
+            "Vest"
+        ],
+        "notDetected": [
+            "Shoes"
+        ],
+        "timestamp": "2026-02-28T15-43-49",
+        "image": "/static-logs/text/2026-02-28T15-43-49_plot.jpg"
+    },
+    {
+        "worker": "Test User",
+        "detected": [
+            "Goggles",
+            "Vest"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Shoes"
+        ],
+        "timestamp": "2026-04-13T11-59-49"
+    },
+    {
+        "worker": "Test User",
+        "detected": [
+            "Goggles",
+            "Vest"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Shoes"
+        ],
+        "timestamp": "2026-04-13T12-08-31"
+    },
+    {
+        "worker": "Test User",
+        "detected": [
+            "Goggles",
+            "Vest"
+        ],
+        "notDetected": [
+            "Helmet",
+            "Shoes"
+        ],
+        "timestamp": "2026-04-13T12-16-08"
+    }
+]

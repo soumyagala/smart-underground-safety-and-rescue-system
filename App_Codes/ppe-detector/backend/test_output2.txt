@@ -1,0 +1,3 @@
+User found: superadmin
+Hash in DB: $2b$12$5ugdN5s3zlT1EkIJtDJoQun9fT1TYM.ujg1vzWCGI5To9tC4aPCxK
+Password 'admin123' is valid: True

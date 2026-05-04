@@ -1,0 +1,34 @@
+[
+    {
+        "timestamp": "2026-02-27 15:05:13",
+        "helmet": "MISSING",
+        "vest": "MISSING",
+        "shoes": "MISSING",
+        "final_status": "PPE INCOMPLETE",
+        "missing_items": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "images_used": [
+            "img1_detected.jpg",
+            "img2_detected.jpg"
+        ]
+    },
+    {
+        "timestamp": "2026-02-27 15:53:37",
+        "helmet": "MISSING",
+        "vest": "MISSING",
+        "shoes": "MISSING",
+        "final_status": "PPE INCOMPLETE",
+        "missing_items": [
+            "Helmet",
+            "Vest",
+            "Shoes"
+        ],
+        "images_used": [
+            "img1_detected.jpg",
+            "img2_detected.jpg"
+        ]
+    }
+]

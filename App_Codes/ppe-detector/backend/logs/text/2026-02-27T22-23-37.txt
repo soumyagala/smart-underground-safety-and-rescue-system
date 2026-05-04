@@ -1,0 +1,5 @@
+Worker: Stavan Sheth
+Time: 2026-02-27T22-23-37
+Detected: Goggles, Gloves, Mask
+Not Detected: Shoes, Helmet, Vest, Safety Shoes
+-------------------------------------------

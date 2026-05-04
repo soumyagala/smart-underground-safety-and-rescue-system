@@ -1,0 +1,72 @@
+﻿WARNING: best.pt not found, falling back to generic yolov8m.pt (no PPE classes!)
+[02/28/26 09:24:33] WARNING  Your inference package version      __init__.py:41
+                             1.0.1 is out of date! Please                      
+                             upgrade to version 1.0.2 of                       
+                             inference for the latest features                 
+                             and bug fixes by running `pip                     
+                             install --upgrade inference`.                     
+py : 
+ModelDependencyMissing: 
+Your `inference` 
+configuration does not 
+support SAM model. Use pip 
+install 'inference[sam]' 
+to install missing 
+requirements.To suppress 
+this warning, set 
+CORE_MODEL_SAM_ENABLED to 
+False.
+At line:1 char:1
++ py -m uvicorn main:app 
+--host 0.0.0.0 --port 8000 
+2>&1 | Out-File -Fi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo         
+     : NotSpecified: (Mod  
+  elDependency...ABLED t   
+ o False.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+ModelDependencyMissing: 
+Your `inference` 
+configuration does not 
+support SAM3 model. 
+Install SAM3 dependencies 
+and set 
+CORE_MODEL_SAM3_ENABLED to 
+True.
+FutureWarning: Importing 
+from timm.models.layers is 
+deprecated, please import 
+via timm.layers
+INFO:     Started server 
+process [22180]
+INFO:     Waiting for 
+application startup.
+INFO:     Application 
+startup complete.
+ERROR:    [Errno 10048] 
+error while attempting to 
+bind on address 
+('0.0.0.0', 8000): 
+[winerror 10048] only one 
+usage of each socket 
+address (protocol/network 
+address/port) is normally 
+permitted
+INFO:     Waiting for 
+application shutdown.
+INFO:     Application 
+shutdown complete.
+MongoDB connection successful
+Database indexes created successfully
+Connected to MongoDB
+Report scheduler registered successfully
+  - Checking for due schedules every 5 minutes
+  - Next check in 5 minutes
+Helmet serial reader disabled
+MongoDB connection closed
